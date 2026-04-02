@@ -1,0 +1,12 @@
+export type { StrapiImage, StrapiImageFormat, StrapiMeta, StrapiResponse, StrapiSingleResponse, StrapiBaseEntity, StrapiTimestamps } from './strapi';
+export type { SEOMetadata } from './seo';
+export type { SchoolAttributes, School } from './school';
+export type { MajorAttributes, Major } from './major';
+export type { AuthorAttributes, Author } from './author';
+export type { ArticleAttributes, Article, ArticleType } from './article';
+export type { ServiceAttributes, Service } from './service';
+export type { TestimonialAttributes, Testimonial } from './testimonial';
+export type { FAQAttributes, FAQ } from './faq';
+export type { LeadSubmission, LeadStatus, LeadSource } from './lead';
+export type { PageAttributes, Page } from './page';
+export type { NavItem } from './navigation';
